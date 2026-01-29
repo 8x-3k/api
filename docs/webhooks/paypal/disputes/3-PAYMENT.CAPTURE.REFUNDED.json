@@ -1,0 +1,71 @@
+{
+  "id": "WH-0EP389920L275762X-24H766619L209944D",
+  "create_time": "2024-08-09T09:23:33.094Z",
+  "resource_type": "refund",
+  "event_type": "PAYMENT.CAPTURE.REFUNDED",
+  "summary": "A EUR 7.99 EUR capture payment was refunded",
+  "resource": {
+    "seller_payable_breakdown": {
+      "total_refunded_amount": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      },
+      "paypal_fee": {
+        "value": "0.28",
+        "currency_code": "EUR"
+      },
+      "gross_amount": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      },
+      "net_amount": {
+        "value": "7.71",
+        "currency_code": "EUR"
+      }
+    },
+    "amount": {
+      "value": "7.99",
+      "currency_code": "EUR"
+    },
+    "update_time": "2024-08-09T02:23:28-07:00",
+    "create_time": "2024-08-09T02:23:28-07:00",
+    "custom_id": "Id-65572a37c302ff52f8a9f80d,Mac-f9:a8:af:b0:1f:44",
+    "links": [
+      {
+        "method": "GET",
+        "rel": "self",
+        "href": "https://api.sandbox.paypal.com/v2/payments/refunds/27120455YE425751B"
+      },
+      {
+        "method": "GET",
+        "rel": "up",
+        "href": "https://api.sandbox.paypal.com/v2/payments/captures/68Y64092A8484532P"
+      }
+    ],
+    "id": "27120455YE425751B",
+    "note_to_payer": "7.99 EUR; 2024-08-09 Credit has been processed and claim is now closed. Please refer Dispute ID PP-R-IUV-10097655. Thank you.",
+    "payer": {
+      "email_address": "owner@iptv.com",
+      "merchant_id": "CB75B88FPPN3Y"
+    },
+    "status": "COMPLETED"
+  },
+  "status": "SUCCESS",
+  "transmissions": [],
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-0EP389920L275762X-24H766619L209944D",
+      "rel": "self",
+      "method": "GET",
+      "encType": "application/json"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-0EP389920L275762X-24H766619L209944D/resend",
+      "rel": "resend",
+      "method": "POST",
+      "encType": "application/json"
+    }
+  ],
+  "event_version": "1.0",
+  "resource_version": "2.0"
+}

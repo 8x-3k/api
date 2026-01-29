@@ -1,0 +1,176 @@
+{
+  "id": "WH-5D1816499G178670U-5KM49081M35505812",
+  "create_time": "2024-08-09T09:27:33.616Z",
+  "resource_type": "dispute",
+  "event_type": "CUSTOMER.DISPUTE.RESOLVED",
+  "summary": "A dispute was resolved with case # PP-R-IUV-10097655",
+  "resource": {
+    "reason": "MERCHANDISE_OR_SERVICE_NOT_RECEIVED",
+    "dispute_channel": "INTERNAL",
+    "create_time": "2024-08-09T09:14:41.224Z",
+    "money_movements": [
+      {
+        "reason": "DISPUTE_SETTLEMENT",
+        "amount": {
+          "value": "7.99",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "affected_party": "SELLER",
+        "type": "DEBIT"
+      },
+      {
+        "reason": "DISPUTE_SETTLEMENT_FEE",
+        "amount": {
+          "value": "0.39",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "affected_party": "SELLER",
+        "type": "DEBIT"
+      },
+      {
+        "reason": "DISPUTE_SETTLEMENT",
+        "amount": {
+          "value": "7.99",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "affected_party": "BUYER",
+        "type": "CREDIT"
+      }
+    ],
+    "dispute_id": "PP-R-IUV-10097655",
+    "dispute_life_cycle_stage": "INQUIRY",
+    "refund_details": {
+      "allowed_refund_amount": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      }
+    },
+    "fund_movements": [
+      {
+        "reason": "DISPUTE_SETTLEMENT",
+        "amount": {
+          "value": "7.99",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "type": "DEBIT",
+        "party": "SELLER"
+      },
+      {
+        "reason": "REVERSED_TRANSACTION_FEE",
+        "amount": {
+          "value": "0.28",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "type": "CREDIT",
+        "party": "SELLER"
+      },
+      {
+        "reason": "DISPUTE_SETTLEMENT",
+        "amount": {
+          "value": "7.99",
+          "currency_code": "EUR"
+        },
+        "initiated_time": "2024-08-09T09:23:29.214Z",
+        "type": "CREDIT",
+        "party": "BUYER"
+      }
+    ],
+    "offer": {
+      "buyer_requested_amount": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      }
+    },
+    "disputed_transactions": [
+      {
+        "buyer_transaction_id": "82G61132LK224994L",
+        "seller": {
+          "name": "Test Store",
+          "merchant_id": "CB75B88FPPN3Y"
+        },
+        "seller_protection_type": "EXPANDED_SELLER_PROTECTION",
+        "seller_transaction_id": "68Y64092A8484532P",
+        "custom": "Id-65572a37c302ff52f8a9f80d,Mac-f9:a8:af:b0:1f:44",
+        "items": [
+          {
+            "reason": "MERCHANDISE_OR_SERVICE_NOT_RECEIVED",
+            "item_id": "SOFTWARE_SERVICE",
+            "item_type": "SERVICE",
+            "item_name": "Membership Purchase",
+            "item_quantity": "1"
+          }
+        ],
+        "seller_protection_eligible": true
+      }
+    ],
+    "update_time": "2024-08-09T09:26:27.797Z",
+    "messages": [
+      {
+        "posted_by": "BUYER",
+        "time_posted": "2024-08-09T09:14:41.224Z",
+        "content": "The documents you add will be shared with the seller. Ensure to not include any confidential information.\nThe documents you add will be shared with the seller. Ensure to not include any confidential information.\nThe documents you add will be shared with the seller. Ensure to not include any confidential information.\n"
+      }
+    ],
+    "links": [
+      {
+        "method": "GET",
+        "rel": "self",
+        "href": "https://api.sandbox.paypal.com/v1/customer/disputes/PP-R-IUV-10097655"
+      }
+    ],
+    "dispute_amount": {
+      "value": "7.99",
+      "currency_code": "EUR"
+    },
+    "dispute_outcome": {
+      "outcome_reason": "SELLER_ISSUED_REFUND",
+      "outcome_code": "RESOLVED_BUYER_FAVOUR",
+      "amount_refunded": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      }
+    },
+    "status": "RESOLVED"
+  },
+  "status": "SUCCESS",
+  "transmissions": [
+    {
+      "webhook_url": "https://242f-61-221-116-28.ngrok-free.app/webhooks/paypal",
+      "http_status": 200,
+      "reason_phrase": "HTTP/1.1 200 Connection established",
+      "response_headers": {
+        "Etag": "W/\"18-DXxZsXTduM21SfturgTaT6rykQk\"",
+        "Access-Control-Allow-Origin": "*",
+        "Connection": "keep-alive",
+        "Content-Length": "24",
+        "Date": "Fri, 09 Aug 2024 09:27:57 GMT",
+        "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept",
+        "X-Powered-By": "Express",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "transmission_id": "a4dce160-5631-11ef-88dd-7de26d2e5eed",
+      "status": "SUCCESS",
+      "timestamp": "2024-08-09T09:27:49Z"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-5D1816499G178670U-5KM49081M35505812",
+      "rel": "self",
+      "method": "GET",
+      "encType": "application/json"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-5D1816499G178670U-5KM49081M35505812/resend",
+      "rel": "resend",
+      "method": "POST",
+      "encType": "application/json"
+    }
+  ],
+  "event_version": "1.0"
+}

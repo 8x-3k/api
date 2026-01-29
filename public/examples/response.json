@@ -1,0 +1,40 @@
+{
+    "android_version_code": "1.1",
+    "apk_url": "https://iboiptv.com/upload/android_1.1.apk",
+    "device_key": "212600",
+    "expire_date": "2022-11-07",
+    "is_google_paid": false,
+    "is_trial": 0,
+    "notification": {
+        "content": "IBO PLAYER is a General Media Player and it doesn\u0027t include any content or playlists",
+        "title": "IBO PLAYER doesn\u0027t sell playlists or subscriptions"
+    },
+    "urls": [
+        {
+            "epg_url": "",
+            "id": "demo",
+            "is_protected": "0",
+            "password": "",
+            "playlist_name": "Sample Url ",
+            "playlist_type": "general",
+            "url": "http://demo.flysat.live:80/get.php?username=u6eaoj37TQ&password=WoXkUddtWC&type=m3u_plus&output=mpegts",
+            "username": ""
+        }
+    ],
+    "mac_registered": true,
+    "themes": [
+        {
+            "name": "black screen",
+            "url": "http://iboiptv.com/images/upload/698079.png"
+        },
+        {
+            "name": "honor wallpaper",
+            "url": "http://iboiptv.com/images/upload/166531.jpg"
+        },
+        {
+            "name": "backgroundmain",
+            "url": "http://iboiptv.com/images/upload/784319.jpg"
+        }
+    ],
+    "trial_days": 7
+}

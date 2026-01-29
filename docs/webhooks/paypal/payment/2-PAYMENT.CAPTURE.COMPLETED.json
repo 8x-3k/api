@@ -1,0 +1,100 @@
+{
+  "id": "WH-0EG65577074788252-1A35297927762222F",
+  "create_time": "2024-08-09T09:10:56.427Z",
+  "resource_type": "capture",
+  "event_type": "PAYMENT.CAPTURE.COMPLETED",
+  "summary": "Payment completed for EUR 7.99 EUR",
+  "resource": {
+    "payee": {
+      "email_address": "owner@iptv.com",
+      "merchant_id": "CB75B88FPPN3Y"
+    },
+    "amount": {
+      "value": "7.99",
+      "currency_code": "EUR"
+    },
+    "seller_protection": {
+      "dispute_categories": ["ITEM_NOT_RECEIVED", "UNAUTHORIZED_TRANSACTION"],
+      "status": "ELIGIBLE"
+    },
+    "supplementary_data": {
+      "related_ids": {
+        "order_id": "5SR1655746232953G"
+      }
+    },
+    "update_time": "2024-08-09T09:10:52Z",
+    "create_time": "2024-08-09T09:10:52Z",
+    "final_capture": true,
+    "seller_receivable_breakdown": {
+      "paypal_fee": {
+        "value": "0.67",
+        "currency_code": "EUR"
+      },
+      "gross_amount": {
+        "value": "7.99",
+        "currency_code": "EUR"
+      },
+      "net_amount": {
+        "value": "7.32",
+        "currency_code": "EUR"
+      }
+    },
+    "custom_id": "Id-65572a37c302ff52f8a9f80d,Mac-f9:a8:af:b0:1f:44",
+    "links": [
+      {
+        "method": "GET",
+        "rel": "self",
+        "href": "https://api.sandbox.paypal.com/v2/payments/captures/68Y64092A8484532P"
+      },
+      {
+        "method": "POST",
+        "rel": "refund",
+        "href": "https://api.sandbox.paypal.com/v2/payments/captures/68Y64092A8484532P/refund"
+      },
+      {
+        "method": "GET",
+        "rel": "up",
+        "href": "https://api.sandbox.paypal.com/v2/checkout/orders/5SR1655746232953G"
+      }
+    ],
+    "id": "68Y64092A8484532P",
+    "status": "COMPLETED"
+  },
+  "status": "SUCCESS",
+  "transmissions": [
+    {
+      "webhook_url": "https://242f-61-221-116-28.ngrok-free.app/webhooks/paypal",
+      "http_status": 200,
+      "reason_phrase": "HTTP/1.1 200 Connection established",
+      "response_headers": {
+        "Etag": "W/\"18-DXxZsXTduM21SfturgTaT6rykQk\"",
+        "Access-Control-Allow-Origin": "*",
+        "Connection": "keep-alive",
+        "Content-Length": "24",
+        "Date": "Fri, 09 Aug 2024 09:11:17 GMT",
+        "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept",
+        "X-Powered-By": "Express",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "transmission_id": "4de464c0-562f-11ef-88dd-7de26d2e5eed",
+      "status": "SUCCESS",
+      "timestamp": "2024-08-09T09:11:04Z"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-0EG65577074788252-1A35297927762222F",
+      "rel": "self",
+      "method": "GET",
+      "encType": "application/json"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-0EG65577074788252-1A35297927762222F/resend",
+      "rel": "resend",
+      "method": "POST",
+      "encType": "application/json"
+    }
+  ],
+  "event_version": "1.0",
+  "resource_version": "2.0"
+}

@@ -1,0 +1,126 @@
+{
+  "id": "evt_3PvjMTEc7W2ItxmK1Ve9h6pA",
+  "object": "event",
+  "api_version": "2022-11-15",
+  "created": 1725556961,
+  "data": {
+    "object": {
+      "id": "ch_3PvjMTEc7W2ItxmK1CMfn1t6",
+      "object": "charge",
+      "amount": 799,
+      "amount_captured": 799,
+      "amount_refunded": 799,
+      "application": null,
+      "application_fee": null,
+      "application_fee_amount": null,
+      "balance_transaction": "txn_3PvjMTEc7W2ItxmK1axZ2XVQ",
+      "billing_details": {
+        "address": {
+          "city": null,
+          "country": "TW",
+          "line1": null,
+          "line2": null,
+          "postal_code": null,
+          "state": null
+        },
+        "email": "joshkay.dev@gmail.com",
+        "name": "Josh Kay",
+        "phone": null
+      },
+      "calculated_statement_descriptor": "Stripe",
+      "captured": true,
+      "created": 1725556850,
+      "currency": "eur",
+      "customer": null,
+      "description": null,
+      "destination": null,
+      "dispute": null,
+      "disputed": false,
+      "failure_balance_transaction": null,
+      "failure_code": null,
+      "failure_message": null,
+      "fraud_details": {},
+      "invoice": null,
+      "livemode": false,
+      "metadata": {},
+      "on_behalf_of": null,
+      "order": null,
+      "outcome": {
+        "network_status": "approved_by_network",
+        "reason": null,
+        "risk_level": "normal",
+        "risk_score": 11,
+        "seller_message": "Payment complete.",
+        "type": "authorized"
+      },
+      "paid": true,
+      "payment_intent": "pi_3PvjMTEc7W2ItxmK150NYfXF",
+      "payment_method": "pm_1PvjMREc7W2ItxmK3VjVG4Z1",
+      "payment_method_details": {
+        "card": {
+          "amount_authorized": 799,
+          "authorization_code": null,
+          "brand": "visa",
+          "checks": {
+            "address_line1_check": null,
+            "address_postal_code_check": null,
+            "cvc_check": "pass"
+          },
+          "country": "US",
+          "exp_month": 12,
+          "exp_year": 2034,
+          "extended_authorization": {
+            "status": "disabled"
+          },
+          "fingerprint": "KyByriCfLXguRNH5",
+          "funding": "credit",
+          "incremental_authorization": {
+            "status": "unavailable"
+          },
+          "installments": null,
+          "last4": "4242",
+          "mandate": null,
+          "multicapture": {
+            "status": "unavailable"
+          },
+          "network": "visa",
+          "network_token": {
+            "used": false
+          },
+          "overcapture": {
+            "maximum_amount_capturable": 799,
+            "status": "unavailable"
+          },
+          "three_d_secure": null,
+          "wallet": null
+        },
+        "type": "card"
+      },
+      "receipt_email": null,
+      "receipt_number": null,
+      "receipt_url": "https://pay.stripe.com/receipts/payment/CAcaFwoVYWNjdF8xTUEybzJFYzdXMkl0eG1LKOLR57YGMgZu2bUP-r86LBawJX7UcSFQlqA7subkirdZOSCgzBlV-AvOsVTDlbpnJj436W3Hstn7Gvc0",
+      "refunded": true,
+      "review": null,
+      "shipping": null,
+      "source": null,
+      "source_transfer": null,
+      "statement_descriptor": null,
+      "statement_descriptor_suffix": null,
+      "status": "succeeded",
+      "transfer_data": null,
+      "transfer_group": null
+    },
+    "previous_attributes": {
+      "amount_refunded": 0,
+      "receipt_url": "https://pay.stripe.com/receipts/payment/CAcaFwoVYWNjdF8xTUEybzJFYzdXMkl0eG1LKOHR57YGMgYa73i4iI46LBb60feWPUHCrMC97hGyBhwHWo4JGRtwhgxQCu43NAg6cg6DnxUOCtMY-t54",
+      "refunded": false
+    }
+  },
+  "livemode": false,
+  "pending_webhooks": 1,
+  "request": {
+    "id": "req_TckESuurhPuBeI",
+    "idempotency_key": "49ec34ac-1a32-4208-8668-85f525ea349d"
+  },
+  "type": "charge.refunded"
+}

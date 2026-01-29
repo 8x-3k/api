@@ -1,0 +1,128 @@
+{
+  "id": "WH-3DY43289H76926945-72H63893MD929674T",
+  "create_time": "2024-08-09T09:10:30.251Z",
+  "resource_type": "checkout-order",
+  "event_type": "CHECKOUT.ORDER.APPROVED",
+  "summary": "An order has been approved by buyer",
+  "resource": {
+    "create_time": "2024-08-09T09:09:42Z",
+    "purchase_units": [
+      {
+        "reference_id": "Id-65572a37c302ff52f8a9f80d,Mac-f9:a8:af:b0:1f:44",
+        "amount": {
+          "currency_code": "EUR",
+          "value": "7.99",
+          "breakdown": {
+            "item_total": {
+              "currency_code": "EUR",
+              "value": "7.99"
+            }
+          }
+        },
+        "payee": {
+          "email_address": "owner@iptv.com",
+          "merchant_id": "CB75B88FPPN3Y",
+          "display_data": {
+            "brand_name": "iboplayer pro"
+          }
+        },
+        "custom_id": "Id-65572a37c302ff52f8a9f80d,Mac-f9:a8:af:b0:1f:44",
+        "items": [
+          {
+            "name": "Membership Purchase",
+            "unit_amount": {
+              "currency_code": "EUR",
+              "value": "7.99"
+            },
+            "quantity": "1",
+            "description": "Membership activation of iboplayer pro",
+            "sku": "SOFTWARE_SERVICE",
+            "category": "DIGITAL_GOODS"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "href": "https://api.sandbox.paypal.com/v2/checkout/orders/5SR1655746232953G",
+        "rel": "self",
+        "method": "GET"
+      },
+      {
+        "href": "https://api.sandbox.paypal.com/v2/checkout/orders/5SR1655746232953G",
+        "rel": "update",
+        "method": "PATCH"
+      },
+      {
+        "href": "https://api.sandbox.paypal.com/v2/checkout/orders/5SR1655746232953G/capture",
+        "rel": "capture",
+        "method": "POST"
+      }
+    ],
+    "id": "5SR1655746232953G",
+    "payment_source": {
+      "paypal": {
+        "email_address": "buyer@iptv.com",
+        "account_id": "9BCPDKXMZAYEA",
+        "account_status": "VERIFIED",
+        "name": {
+          "given_name": "IPTV",
+          "surname": "Buyer"
+        },
+        "address": {
+          "country_code": "US"
+        }
+      }
+    },
+    "intent": "CAPTURE",
+    "payer": {
+      "name": {
+        "given_name": "IPTV",
+        "surname": "Buyer"
+      },
+      "email_address": "buyer@iptv.com",
+      "payer_id": "9BCPDKXMZAYEA",
+      "address": {
+        "country_code": "US"
+      }
+    },
+    "status": "APPROVED"
+  },
+  "status": "SUCCESS",
+  "transmissions": [
+    {
+      "webhook_url": "https://242f-61-221-116-28.ngrok-free.app/webhooks/paypal",
+      "http_status": 200,
+      "reason_phrase": "HTTP/1.1 200 Connection established",
+      "response_headers": {
+        "Etag": "W/\"8-4KI453sC4udi1nknFqs/ZdgvN9k\"",
+        "Access-Control-Allow-Origin": "*",
+        "Connection": "keep-alive",
+        "Content-Length": "8",
+        "Date": "Fri, 09 Aug 2024 09:10:57 GMT",
+        "Access-Control-Allow-Headers": "Origin, X-Requested-With, Content-Type, Accept",
+        "X-Powered-By": "Express",
+        "Content-Type": "text/html; charset=utf-8"
+      },
+      "transmission_id": "41a02280-562f-11ef-82ad-fb0d6feea5a2",
+      "status": "SUCCESS",
+      "timestamp": "2024-08-09T09:10:43Z"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-3DY43289H76926945-72H63893MD929674T",
+      "rel": "self",
+      "method": "GET",
+      "encType": "application/json"
+    },
+    {
+      "href": "https://api.sandbox.paypal.com/v1/notifications/webhooks-events/WH-3DY43289H76926945-72H63893MD929674T/resend",
+      "rel": "resend",
+      "method": "POST",
+      "encType": "application/json"
+    }
+  ],
+  "event_version": "1.0",
+  "resource_version": "2.0"
+}
